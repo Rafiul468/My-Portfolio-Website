@@ -642,6 +642,7 @@
     justify-content: space-between;
     margin-bottom: 10px;
     font-weight: 600;
+    color: #000103;
 }
 
 .skill-info span:last-child {
