@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my-portfolio-website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section>
+      <nav class="navbar md:navbar-expand bg-1">
+        <div class="container-fluid">
+          <a class="navbar-brand portfolio-brand" href="#"> &lt;RR/&gt; </a>
+          <button
+            class="btn-icon navbar-toggler"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarDrawer"
+            aria-controls="navbarDrawer"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+
+          <dialog
+            class="drawer drawer-start"
+            id="navbarDrawer"
+            aria-labelledby="navbarDrawerLabel"
+          >
+            <div class="drawer-header">
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="drawer"
+                aria-label="Close"
+              ></button>
+            </div>
+
+            <div class="drawer-body mb-2 md:mb-0">
+              <ul class="nav navbar-nav ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#experience">Experience</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#contact">Contact</a>
+                </li>
+              </ul>
+
+              <a href="image/My_CV.pdf" download class="resume-btn">
+                <i class="fa-solid fa-arrow-down-long"></i>
+                Resume
+              </a>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+    </section>
+
+    <section class="section-container">
+      <div class="availability-section">
+        <div class="availability">
+          <span class="dot"></span>
+          Available for opportunities
+        </div>
+
+        <h4 class="title-h4">Hello, I'm</h4>
+
+        <h1 class="title-h1">
+          <span class="White-text">MD.Rafiul Islam</span>
+          <span class="blue-text">Rakib Mondol.</span>
+        </h1>
+
+        <h3 class="title-h3">
+          Software Developer <span>& Problem Solver</span>
+        </h3>
+
+        <p class="title-description">
+          I design and build fast, accessible digital products that turn
+          ambitious ideas into thoughtful, dependable experiences.
+        </p>
+
+        <div class="content-buttons">
+          <a href="https://github.com/Rafiul468" class="work-btn">
+            View my work <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="image/My_CV.pdf" download class="download-btn">
+            <i class="fa-solid fa-arrow-down-long"></i>
+            Download resume
+          </a>
+        </div>
+
+        <div class="social-links">
+          <span>Find me online</span>
+          <a href="https://github.com/Rafiul468"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/md-rafiul-islam-rakib-7a8b953a2/"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/rafiiul.islam.rakib.2025"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+        <section class="stats-section">
+          <div class="stat-item">
+            <h2>50+</h2>
+            <p>Projects shipped</p>
+          </div>
+          <div class="stat-item">
+            <h2>30+</h2>
+            <p>Happy clients</p>
+          </div>
+          <div class="stat-item">
+            <h2>99%</h2>
+            <p>Client satisfaction</p>
+          </div>
+        </section>
+      </div>
+      <div class="protfulio-profile">
+        <div class="protfulio-image">
+          <img src="image/profile.png" alt="My Profile" />
+        </div>
+      </div>
+    </section>
+  </body>
+  <main>
+    <section class="about-section">
+      <div class="about-left">
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <span class="file-name">developer.ts</span>
+          </div>
+          <div class="code-content">
+            <pre><code><span class="code-blue">const</span> developer = {
+  name: <span class="code-green">'MD. Rafiul Islam Rakib Mondol'</span>,
+  role: <span class="code-green">'Software Developer'</span>,
+  loves: [
+    <span class="code-green">'clean architecture'</span>,
+    <span class="code-green">'thoughtful design'</span>,
+    <span class="code-green">'solving real problems'</span>
+  ],
+  currentlyLearning: <span class="code-green">'Always'</span>
+}</code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <span class="about-label">ABOUT ME</span>
+        <h2>
+          More than code.
+          <span>I build with purpose.</span>
+        </h2>
+        <h4>
+          I'm MD. Rafiul Islam Rakib Mondol, an aspiring Software Engineer
+          passionate about Python, backend development, and building clean,
+          efficient applications.
+        </h4>
+        <p>
+          I love solving real-world problems and continuously learning new
+          technologies.
+        </p>
+        <div class="about-features">
+          <div class="feature-item">
+            <i class="fa-solid fa-check"></i>
+            <div>
+              <h5>Problem-focused</h5>
+              <p>Solving real-world problems.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-check"></i>
+            <div>
+              <h5>Detail-oriented</h5>
+              <p>Quality lives in the small details.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="about-link">
+          Let's work together
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+    <section class="skills-education-section">
+      <div
+        class="container"
+        style="max-width: 1140px; margin: 0 auto; padding: 0 16px"
+      >
+        <div
+          class="section-heading"
+          style="text-align: center; margin-bottom: 40px"
+        >
+          <span class="section-label">MY BACKGROUND</span>
+          <h2>Skills & Education</h2>
+          <p>My technical expertise and academic journey.</p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 24px">
+          <div style="flex: 1 1 400px; min-width: 0">
+            <div class="skill-card" style="box-sizing: border-box">
+              <div class="card-header-custom">
+                <div class="card-icon">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <div>
+                  <h3>Technical Toolkit</h3>
+                  <p>My current areas of strength</p>
+                </div>
+              </div>
+              <div class="skill-category">
+                <h6>EXPERTISE</h6>
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>C Programming</span>
+                    <span>95%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      style="width: 95%; height: 100%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>C++ Data Structures and Algorithms</span>
+                    <span>95%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      style="width: 95%; height: 100%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>Python OOP</span>
+                    <span>95%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      style="width: 95%; height: 100%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>Data Base Management</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      style="width: 90%; height: 100%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>Html</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      style="width: 90%; height: 100%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>CSS</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-bar"
+                      style="width: 90%; height: 100%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="tools-section">
+                  <h6>TOOLS I WORK WITH</h6>
+                  <div class="tools-list">
+                    <span>VS Code</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>MySQL Workbench</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="flex: 1 1 400px; min-width: 0">
+            <div class="education-card" style="box-sizing: border-box">
+              <div class="card-header-custom">
+                <div class="card-icon">
+                  <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <div>
+                  <h3>Education</h3>
+                  <p>Where the foundation was built</p>
+                </div>
+              </div>
+              <div class="education-timeline">
+                <div class="timeline-item">
+                  <span class="timeline-date">2023 – 2027 (Expected)</span>
+                  <h4>Diploma in Engineering</h4>
+                  <p>Kurigram Gov. Polytechnic Institute</p>
+                  <p>Computer Science & Technology</p>
+                  <p>conpl</p>
+                </div>
+                <div class="timeline-item">
+                  <span class="timeline-date">2023</span>
+                  <h4>Secondary School Certificate</h4>
+                  <p>Rather Bazar B.M. High School</p>
+                  <p>Passed</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects">
+      <div class="container">
+        <div class="label">SELECTED WORK</div>
+        <h2 class="title">Projects that solve <span>real problems.</span></h2>
+
+        <div
+          class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-5"
+        >
+          <p class="muted m-0">
+            A few products I've helped take from idea to launch.
+          </p>
+          <a href="#" class="link"
+            >Start a project <i class="bi bi-arrow-right"></i
+          ></a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="project-card">
+              <div class="thumb">
+                <img
+                  src="image/fortfulio_1.jpeg"
+                  alt="Nexus Analytics"
+                  onerror="this.remove()"
+                />
+                <span class="num">01</span>
+              </div>
+              <div class="body">
+                <div class="type">DESKTOP APPLICATION</div>
+                <h3>Bus Ticket Management System</h3>
+                <p class="muted">
+                  A Python-based bus ticket management application designed to
+                  simplify ticket booking, manage passenger information, and
+                  organize booking records efficiently.
+                </p>
+                <div class="tags">
+                  <span>Python</span><span>GUI</span><span>Database</span>
+                </div>
+                <a href="http://127.0.0.1:5500/index.html" class="link"
+                  >Project details <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="project-card">
+              <div class="thumb">
+                <img
+                  src="image/portfulio_2.jpeg"
+                  alt="Flux Finance"
+                  onerror="this.remove()"
+                />
+                <span class="num">02</span>
+              </div>
+              <div class="body">
+                <div class="type">DESKTOP APPLICATION</div>
+                <h3>Smart Restaurent Management System</h3>
+                <p class="muted">
+                  A Python OOP-based application for managing restaurant orders,
+                  payments, kitchen operations, and customer service.
+                </p>
+                <div class="tags">
+                  <span>Python</span><span>OOP</span><span>GUI</span>
+                </div>
+                <a
+                  href="http://127.0.0.1:5502/index.html#technology"
+                  class="link"
+                  >Project details <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="project-card">
+              <div class="thumb">
+                <img
+                  src="image/potfulio_3.jpeg"
+                  alt="Clarity AI"
+                  onerror="this.remove()"
+                />
+                <span class="num">03</span>
+              </div>
+              <div class="body">
+                <div class="type">DESKTOP APPLICATION</div>
+                <h3>School Management System</h3>
+                <p class="muted">
+                  A smart school management solution that simplifies student
+                  management, teacher records, attendance tracking, and academic
+                  activities.
+                </p>
+                <div class="tags">
+                  <span>React</span><span>OpenAI</span><span>Python</span>
+                </div>
+                <a href="http://127.0.0.1:5503/index.html#" class="link"
+                  >Project details <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="more text-center mt-5">
+          <span class="muted">Want to see more?</span>
+          <a href="https://github.com/Rafiul468"
+            ><i class="bi bi-github"></i> Explore my GitHub</a
+          >
+        </div>
+      </div>
+    </section>
+    <section class="testimonial-section">
+      <div class="container">
+        <div class="testimonial-content">
+          <div class="quote-icon">
+            <i class="fa-solid fa-quote-left"></i>
+          </div>
+          <div class="quote-text">
+            <p>
+              "Building this project helped me understand how to design
+              practical software solutions. It improved my problem-solving
+              skills and strengthened my programming knowledge."
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">RR</div>
+            <div class="author-info">
+              <h6>Rafiul Islam</h6>
+              <span>Software Developer · Project Creator</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="contact">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Left side -->
+          <div class="col-lg-6">
+            <div class="tag">LET'S CONNECT</div>
+            <h2>Have an idea? <span>Let's make it happen.</span></h2>
+            <p class="intro">
+              I'm always open to discussing product ideas, new opportunities, or
+              the next hard problem. Drop me a message and I'll get back within
+              24–48 hours.
+            </p>
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6">
+                <a class="info" href="mailto:hello@arifrahman.dev">
+                  <i class="bi bi-envelope"></i>
+                  <div><small>EMAIL</small><b>rafiulrafi468@gmail.com</b></div>
+                </a>
+              </div>
+              <div class="col-sm-6">
+                <a class="info" href="tel:+8801712345678">
+                  <i class="bi bi-telephone"></i>
+                  <div><small>PHONE</small><b>+880 1736325219</b></div>
+                </a>
+              </div>
+              <div class="col-sm-6">
+                <a
+                  class="info"
+                  href="https://wa.me/+8801736325219"
+                  target="_blank"
+                >
+                  <i class="bi bi-whatsapp"></i>
+                  <div><small>WHATSAPP</small><b>Message me directly</b></div>
+                </a>
+              </div>
+              <div class="col-sm-6">
+                <div class="info">
+                  <i class="bi bi-geo-alt"></i>
+                  <div><small>LOCATION</small><b>Dhaka, Bangladesh</b></div>
+                </div>
+              </div>
+            </div>
+            <div class="social">
+              <span>Follow along</span>
+              <hr />
+              <a href="https://github.com/Rafiul468" aria-label="GitHub"
+                ><i class="bi bi-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/md-rafiul-islam-rakib-7a8b953a2/"
+                aria-label="LinkedIn"
+                ><i class="bi bi-linkedin"></i
+              ></a>
+              <a
+                href="https://www.facebook.com/rafiiul.islam.rakib.2025"
+                aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <form
+              class="form-card"
+              action="https://formspree.io/f/xljnwega"
+              method="POST"
+            >
+              <div
+                class="d-flex justify-content-between align-items-center mb-4"
+              >
+                <h3>Send me a message</h3>
+                <i class="bi bi-send head-icon"></i>
+              </div>
+              <label for="name">Your name</label>
+              <input
+                id="name"
+                name="name"
+                class="form-control"
+                placeholder="e.g. John Smith"
+                required
+              />
+              <label for="email">Email address</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                class="form-control"
+                placeholder="john@example.com"
+                required
+              />
+              <label for="subject">Subject</label>
+              <input
+                id="subject"
+                name="subject"
+                class="form-control"
+                placeholder="What's this about?"
+              />
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                class="form-control"
+                placeholder="Tell me a little about your idea..."
+                required
+              ></textarea>
+              <button type="submit">
+                Send message <i class="bi bi-send ms-2"></i>
+              </button>
+              <p class="note">
+                By submitting, you agree to be contacted about your inquiry.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="ft">
+  <div class="ft-wrap">
+    <div class="ft-grid">
+      <div>
+        <div class="logo"><span>&lt;</span>RR<span>/&gt;</span></div>
+        <p class="about">Building thoughtful digital products, one clean commit at a time.</p>
+        <div class="copy">© 2026 MD.Rafiul Islam Rakib Mondol. All rights reserved.</div>
+      </div>
+      <div>
+        <h6>Navigation</h6>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Get in touch</h6>
+        <ul>
+          <li><a href="mailto:rafiulrafi468@gmail.com">rafiulrafi468@gmail.com</a></li>
+          <li><a href="tel:+8801736325219">+8801736325219</a></li>
+          <li>Dhaka, Bangladesh</li>
+        </ul>
+      </div>
+      <div>
+        <h6>Find me online</h6>
+        <p>Let's stay connected.</p>
+        <div class="socials">
+          <a href="https://github.com/Rafiul468" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/md-rafiul-islam-rakib-7a8b953a2/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.facebook.com/rafiiul.islam.rakib.2025" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>Designed with intention. Built with care.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</html>
