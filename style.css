@@ -1168,6 +1168,13 @@ body {
     padding: 0;
 }
 
+@media (max-width: 767px) {
+    .contact > .container > .row {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
 .contact .form-control {
     display: block;
     width: 100%;
